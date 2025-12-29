@@ -1,0 +1,9 @@
+﻿namespace ShopHub.DTOs
+{
+    public class UpdateUserRoleDto
+    {
+        public int UserId { get; set; }
+        public string Role { get; set; }
+
+    }
+}
